@@ -1,0 +1,24 @@
+<!doctype html><html lang="am"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Concept Admin</title>
+<style>
+:root{--bg:#eef1f8;--card:#fff;--ink:#17203d;--dim:#66708f;--line:#dce1ef;--pri:#3346d3;--ok:#0b8a63;--bad:#c4314b;--gold:#f2b824;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1430;--card:#1a2145;--ink:#eef0fb;--dim:#a2abcf;--line:#2d376a;--pri:#7d8cff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,"Noto Sans Ethiopic",sans-serif;padding-bottom:84px}
+header{background:#1d2766;color:#fff;padding:calc(16px + env(safe-area-inset-top)) 16px 16px;border-bottom:4px solid var(--gold);display:flex;justify-content:space-between;align-items:center}
+h1{font-size:20px;margin:0}main{max-width:760px;margin:auto;padding:14px}
+input,select,textarea,button{font:inherit;color:inherit;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card);width:100%}
+textarea{min-height:80px}label{display:block;margin:10px 0;color:var(--dim)}label>*{color:var(--ink)}
+button{width:auto;cursor:pointer;font-weight:600}.pri{background:var(--pri);border-color:var(--pri);color:#fff}.bad{color:var(--bad)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>input,.row>select{flex:1;min-width:110px}
+.item{background:var(--card);border-radius:14px;padding:12px 14px;margin:10px 0;border-left:5px solid var(--pri)}
+.item small{color:var(--dim);display:block;margin-bottom:8px;overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stats button{width:100%;text-align:left;padding:18px}.stats b{display:block;font-size:30px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;overflow-x:auto;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;border:0;font-size:12px;white-space:nowrap}nav .on{background:var(--pri);color:#fff}
+dialog{border:0;border-radius:18px;background:var(--card);color:var(--ink);width:min(560px,94vw);max-height:90vh}
+#msg{position:fixed;bottom:90px;left:12px;right:12px;background:#17203d;color:#fff;padding:12px;border-radius:12px;display:none;z-index:9}
+</style></head><body>
+<header><h1>Concept Admin</h1><button id="out" hidden>ውጣ</button></header><main id="app"></main><nav id="nav" hidden></nav>
+<dialog id="dlg"></dialog><div id="msg" role="status"></div>
+<script src="supabase.js"></script>
+<script>window.supabase||document.write('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"><\/script>')</script>
+<script src="app.js"></script></body></html>
